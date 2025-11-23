@@ -1,0 +1,18 @@
+{
+  "customers": [
+    { "id": 1, "name": "محمد أحمد", "phone": "96777123456", "balance": 0, "transactions": [] },
+    { "id": 2, "name": "شركة النور", "phone": "", "balance": 1500, "transactions": [] }
+  ],
+  "employees": [
+    { "id": 101, "name": "علي الطباخ", "role": "شيف", "balance": 50000, "salary": 100000, "transactions": [] }
+  ],
+  "suppliers": [
+    { "id": 201, "name": "مخبز السلام", "phone": "777000000", "balance": 2000, "transactions": [] }
+  ],
+  "items": [
+    { "name": "سندوتش بيض", "price": 200 },
+    { "name": "سندوتش فاصوليا", "price": 300 },
+    { "name": "شاي عدني", "price": 150 },
+    { "name": "عصير ليمون", "price": 400 }
+  ]
+}
